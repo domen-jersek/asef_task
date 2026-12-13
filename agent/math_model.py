@@ -1,5 +1,8 @@
 """Answer integer-valued math questions with local Ollama inference."""
 
+# Earlier experiment with a dedicated local math model.
+# Kept for reference; not used by the final agent.
+
 import json
 from urllib.request import Request, urlopen
 

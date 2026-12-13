@@ -144,5 +144,6 @@ The final script does not patch the source code or modify the original test fixt
 - `investigation.md` – detailed investigation, decisions and experiments.
 - `results/` – original test results, diagnostic experiment and script verification.
 - `coverage/` – coverage reports and verification results.
+- `investigation_tldr.md` – a short summary of the investigation and key findings.
 
 The detailed reasoning behind the build configuration, test failures and coverage methodology is available in `investigation.md`.
