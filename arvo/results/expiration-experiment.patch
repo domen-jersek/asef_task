@@ -1,0 +1,35 @@
+diff --git a/tests/internal/aws_credentials_http.c b/tests/internal/aws_credentials_http.c
+index 55912da3a..f0e0dcbce 100644
+--- a/tests/internal/aws_credentials_http.c
++++ b/tests/internal/aws_credentials_http.c
+@@ -18,7 +18,7 @@
+ 
+ #define HTTP_CREDENTIALS_RESPONSE "{\n\
+     \"AccessKeyId\": \"http_akid\",\n\
+-    \"Expiration\": \"2025-10-24T23:00:23Z\",\n\
++    \"Expiration\": \"2027-10-24T23:00:23Z\",\n\
+     \"RoleArn\": \"TASK_ROLE_ARN\",\n\
+     \"SecretAccessKey\": \"http_skid\",\n\
+     \"Token\": \"http_token\"\n\
+diff --git a/tests/internal/aws_credentials_sts.c b/tests/internal/aws_credentials_sts.c
+index 146d937e7..6720e1136 100644
+--- a/tests/internal/aws_credentials_sts.c
++++ b/tests/internal/aws_credentials_sts.c
+@@ -45,7 +45,7 @@ xmlns=\"https://sts.amazonaws.com/doc/2011-06-15/\">\n\
+     <Credentials>\n\
+       <SessionToken>eks_token</SessionToken>\n\
+       <SecretAccessKey>eks_skid</SecretAccessKey>\n\
+-      <Expiration>2025-10-24T23:00:23Z</Expiration>\n\
++      <Expiration>2027-10-24T23:00:23Z</Expiration>\n\
+       <AccessKeyId>eks_akid</AccessKeyId>\n\
+     </Credentials>\n\
+     <Provider>www.amazon.com</Provider>\n\
+@@ -67,7 +67,7 @@ xmlns=\"https://sts.amazonaws.com/doc/\n\
+       <AccessKeyId>sts_akid</AccessKeyId>\n\
+       <SecretAccessKey>sts_skid</SecretAccessKey>\n\
+       <SessionToken>sts_token</SessionToken>\n\
+-      <Expiration>2025-11-09T13:34:41Z</Expiration>\n\
++      <Expiration>2027-11-09T13:34:41Z</Expiration>\n\
+     </Credentials>\n\
+     <PackedPolicySize>6</PackedPolicySize>\n\
+   </AssumeRoleResult>\n\

@@ -1,0 +1,171 @@
+Internal ctest changing into directory: /src/fluent-bit/build
+Test project /src/fluent-bit/build
+      Start  1: flb-it-pack
+ 1/45 Test  #1: flb-it-pack ......................   Passed    0.04 sec
+      Start  2: flb-it-pipe
+ 2/45 Test  #2: flb-it-pipe ......................   Passed    0.00 sec
+      Start  3: flb-it-sds
+ 3/45 Test  #3: flb-it-sds .......................   Passed    0.01 sec
+      Start  4: flb-it-hmac
+ 4/45 Test  #4: flb-it-hmac ......................   Passed    0.01 sec
+      Start  5: flb-it-crypto
+ 5/45 Test  #5: flb-it-crypto ....................   Passed    0.01 sec
+      Start  6: flb-it-hash
+ 6/45 Test  #6: flb-it-hash ......................   Passed    0.01 sec
+      Start  7: flb-it-slist
+ 7/45 Test  #7: flb-it-slist .....................   Passed    0.01 sec
+      Start  8: flb-it-router
+ 8/45 Test  #8: flb-it-router ....................   Passed    0.04 sec
+      Start  9: flb-it-network
+ 9/45 Test  #9: flb-it-network ...................   Passed    0.07 sec
+      Start 10: flb-it-unit_sizes
+10/45 Test #10: flb-it-unit_sizes ................   Passed    0.00 sec
+      Start 11: flb-it-hashtable
+11/45 Test #11: flb-it-hashtable .................   Passed    0.02 sec
+      Start 12: flb-it-http_client
+12/45 Test #12: flb-it-http_client ...............   Passed    0.17 sec
+      Start 13: flb-it-utils
+13/45 Test #13: flb-it-utils .....................   Passed    0.01 sec
+      Start 14: flb-it-gzip
+14/45 Test #14: flb-it-gzip ......................   Passed    0.00 sec
+      Start 15: flb-it-random
+15/45 Test #15: flb-it-random ....................   Passed    0.00 sec
+      Start 16: flb-it-config_map
+16/45 Test #16: flb-it-config_map ................   Passed    0.13 sec
+      Start 17: flb-it-mp
+17/45 Test #17: flb-it-mp ........................   Passed    0.02 sec
+      Start 18: flb-it-input_chunk
+18/45 Test #18: flb-it-input_chunk ...............   Passed   16.87 sec
+      Start 19: flb-it-flb_time
+19/45 Test #19: flb-it-flb_time ..................   Passed    0.01 sec
+      Start 20: flb-it-file
+20/45 Test #20: flb-it-file ......................   Passed    0.01 sec
+      Start 21: flb-it-csv
+21/45 Test #21: flb-it-csv .......................   Passed    0.01 sec
+      Start 22: flb-it-multiline
+22/45 Test #22: flb-it-multiline .................   Passed    0.80 sec
+      Start 23: flb-it-typecast
+23/45 Test #23: flb-it-typecast ..................   Passed    0.01 sec
+      Start 24: flb-it-base64
+24/45 Test #24: flb-it-base64 ....................   Passed    0.01 sec
+      Start 25: flb-it-bucket_queue
+25/45 Test #25: flb-it-bucket_queue ..............   Passed    0.00 sec
+      Start 26: flb-it-flb_event_loop
+26/45 Test #26: flb-it-flb_event_loop ............   Passed    8.50 sec
+      Start 27: flb-it-ring_buffer
+27/45 Test #27: flb-it-ring_buffer ...............   Passed    0.03 sec
+      Start 28: flb-it-config_format
+28/45 Test #28: flb-it-config_format .............   Passed    0.01 sec
+      Start 29: flb-it-config_format_fluentbit
+29/45 Test #29: flb-it-config_format_fluentbit ...   Passed    0.02 sec
+      Start 30: flb-it-gelf
+30/45 Test #30: flb-it-gelf ......................   Passed    0.01 sec
+      Start 31: flb-it-fstore
+31/45 Test #31: flb-it-fstore ....................   Passed    0.01 sec
+      Start 32: flb-it-parser
+32/45 Test #32: flb-it-parser ....................   Passed    0.12 sec
+      Start 33: flb-it-stream_processor
+33/45 Test #33: flb-it-stream_processor ..........   Passed   17.79 sec
+      Start 34: flb-it-record_accessor
+34/45 Test #34: flb-it-record_accessor ...........   Passed    0.07 sec
+      Start 35: flb-it-metrics
+35/45 Test #35: flb-it-metrics ...................   Passed    0.01 sec
+      Start 36: flb-it-signv4
+36/45 Test #36: flb-it-signv4 ....................   Passed    0.07 sec
+      Start 37: flb-it-aws_util
+37/45 Test #37: flb-it-aws_util ..................   Passed    0.30 sec
+      Start 38: flb-it-aws_compress
+38/45 Test #38: flb-it-aws_compress ..............   Passed    0.14 sec
+      Start 39: flb-it-aws_credentials
+39/45 Test #39: flb-it-aws_credentials ...........   Passed    0.14 sec
+      Start 40: flb-it-aws_credentials_ec2
+40/45 Test #40: flb-it-aws_credentials_ec2 .......   Passed    0.17 sec
+      Start 41: flb-it-aws_credentials_sts
+41/45 Test #41: flb-it-aws_credentials_sts .......***Failed    0.23 sec
+Test test_flb_sts_session_name...               [ OK ]
+Test test_sts_uri...                            [ OK ]
+Test process_sts_response...                    [2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[ OK ]
+Test eks_credential_provider...                 [2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[ FAILED ]
+  aws_credentials_sts.c:475: Check g_request_count == 2... failed
+Test eks_credential_provider_random_session_name... [2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[ FAILED ]
+  aws_credentials_sts.c:550: Check g_request_count == 2... failed
+Test test_eks_provider_unexpected_api_response... [2026/12/10 12:49:19] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 12:49:19] [error] [aws_credentials] Failed to parse response from STS
+[2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 12:49:19] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 12:49:19] [error] [aws_credentials] Failed to parse response from STS
+[2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 12:49:19] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 12:49:19] [error] [aws_credentials] Failed to parse response from STS
+[ OK ]
+Test eks_credential_provider_api_error...       [2026/12/10 12:49:19] [error] [aws_credentials] STS assume role request failed
+[2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 12:49:19] [error] [aws_credentials] STS assume role request failed
+[2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 12:49:19] [error] [aws_credentials] STS assume role request failed
+[ OK ]
+Test sts_credential_provider...                 [2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-11-09T13:34:41Z' is less than 5 minutes in the future.
+[2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-11-09T13:34:41Z' is less than 5 minutes in the future.
+[2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-11-09T13:34:41Z' is less than 5 minutes in the future.
+[ FAILED ]
+  aws_credentials_sts.c:758: Check g_request_count == 2... failed
+Test sts_credential_provider_api_error...       [2026/12/10 12:49:19] [error] [aws_credentials] STS assume role request failed
+[2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 12:49:19] [error] [aws_credentials] STS assume role request failed
+[2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 12:49:19] [error] [aws_credentials] STS assume role request failed
+[ OK ]
+Test sts_credential_provider_unexpected_api_response... [2026/12/10 12:49:19] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 12:49:19] [error] [aws_credentials] Failed to parse response from STS
+[2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 12:49:19] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 12:49:19] [error] [aws_credentials] Failed to parse response from STS
+[2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 12:49:19] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 12:49:19] [error] [aws_credentials] Failed to parse response from STS
+[ OK ]
+FAILED: 3 of 10 unit tests have failed.
+
+      Start 42: flb-it-aws_credentials_http
+42/45 Test #42: flb-it-aws_credentials_http ......***Failed    0.08 sec
+Test test_http_provider...                      [2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 12:49:19] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[ FAILED ]
+  aws_credentials_http.c:246: Check g_request_count == 2... failed
+Test test_http_provider_error_case...           [2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[ OK ]
+Test test_http_provider_malformed_response...   [2026/12/10 12:49:19] [error] [aws_credentials] Could not parse credentials response - invalid JSON.
+[2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 12:49:19] [error] [aws_credentials] Could not parse credentials response - invalid JSON.
+[2026/12/10 12:49:19] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 12:49:19] [error] [aws_credentials] Could not parse credentials response - invalid JSON.
+[ OK ]
+FAILED: 1 of 3 unit tests has failed.
+
+      Start 43: flb-it-aws_credentials_profile
+43/45 Test #43: flb-it-aws_credentials_profile ...   Passed    0.15 sec
+      Start 44: flb-it-aws_credentials_process
+44/45 Test #44: flb-it-aws_credentials_process ...   Passed    0.35 sec
+      Start 45: flb-it-lua
+45/45 Test #45: flb-it-lua .......................   Passed    0.01 sec
+
+96% tests passed, 2 tests failed out of 45
+
+Label Time Summary:
+internal    =  46.49 sec*proc (45 tests)
+
+Total Test time (real) =  46.52 sec
+
+The following tests FAILED:
+	 41 - flb-it-aws_credentials_sts (Failed)
+	 42 - flb-it-aws_credentials_http (Failed)
+Errors while running CTest

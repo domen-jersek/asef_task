@@ -1,0 +1,642 @@
+        -:    0:Source:/src/fluent-bit/src/flb_sds.c
+        -:    0:Graph:build/src/CMakeFiles/fluent-bit-static.dir/flb_sds.c.gcno
+        -:    0:Data:build/src/CMakeFiles/fluent-bit-static.dir/flb_sds.c.gcda
+        -:    0:Runs:1
+        -:    0:Programs:1
+        -:    1:/* -*- Mode: C; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- */
+        -:    2:
+        -:    3:/*  Fluent Bit
+        -:    4: *  ==========
+        -:    5: *  Copyright (C) 2015-2022 The Fluent Bit Authors
+        -:    6: *
+        -:    7: *  Licensed under the Apache License, Version 2.0 (the "License");
+        -:    8: *  you may not use this file except in compliance with the License.
+        -:    9: *  You may obtain a copy of the License at
+        -:   10: *
+        -:   11: *      http://www.apache.org/licenses/LICENSE-2.0
+        -:   12: *
+        -:   13: *  Unless required by applicable law or agreed to in writing, software
+        -:   14: *  distributed under the License is distributed on an "AS IS" BASIS,
+        -:   15: *  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+        -:   16: *  See the License for the specific language governing permissions and
+        -:   17: *  limitations under the License.
+        -:   18: */
+        -:   19:
+        -:   20:/*
+        -:   21: * The following SDS interface is a clone/strip-down version of the original
+        -:   22: * SDS library created by Antirez at https://github.com/antirez/sds.
+        -:   23: */
+        -:   24:
+        -:   25:#include <fluent-bit/flb_compat.h>
+        -:   26:#include <fluent-bit/flb_info.h>
+        -:   27:#include <fluent-bit/flb_mem.h>
+        -:   28:#include <fluent-bit/flb_log.h>
+        -:   29:#include <fluent-bit/flb_sds.h>
+        -:   30:#include <fluent-bit/flb_utf8.h>
+        -:   31:
+        -:   32:#include <stdarg.h>
+        -:   33:#include <ctype.h>
+        -:   34:
+function sds_alloc called 10620 returned 100% blocks executed 75%
+    10620:   35:static flb_sds_t sds_alloc(size_t size)
+        -:   36:{
+        -:   37:    void *buf;
+        -:   38:    flb_sds_t s;
+        -:   39:    struct flb_sds *head;
+        -:   40:
+    10620:   41:    buf = flb_malloc(FLB_SDS_HEADER_SIZE + size + 1);
+    10620:   42:    if (!buf) {
+branch  0 taken 0%
+branch  1 taken 100%
+    #####:   43:        flb_errno();
+    #####:   44:        return NULL;
+        -:   45:    }
+        -:   46:
+    10620:   47:    head = buf;
+    10620:   48:    head->len = 0;
+    10620:   49:    head->alloc = size;
+        -:   50:
+    10620:   51:    s = head->buf;
+    10620:   52:    *s = '\0';
+        -:   53:
+    10620:   54:    return s;
+    10620:   55:}
+        -:   56:
+function flb_sds_create_len called 9328 returned 100% blocks executed 83%
+     9328:   57:flb_sds_t flb_sds_create_len(const char *str, int len)
+        -:   58:{
+        -:   59:    flb_sds_t s;
+        -:   60:    struct flb_sds *head;
+        -:   61:
+     9328:   62:    s = sds_alloc(len);
+     9328:   63:    if (!s) {
+branch  0 taken 0%
+branch  1 taken 100%
+    #####:   64:        return NULL;
+        -:   65:    }
+        -:   66:
+     9328:   67:    if (str) {
+branch  0 taken 0%
+branch  1 taken 100%
+     9328:   68:        memcpy(s, str, len);
+     9328:   69:        s[len] = '\0';
+        -:   70:
+     9328:   71:        head = FLB_SDS_HEADER(s);
+     9328:   72:        head->len = len;
+     9328:   73:    }
+     9328:   74:    return s;
+     9328:   75:}
+        -:   76:
+function flb_sds_create called 4206 returned 100% blocks executed 75%
+     4206:   77:flb_sds_t flb_sds_create(const char *str)
+        -:   78:{
+        -:   79:    size_t len;
+        -:   80:
+     4206:   81:    if (!str) {
+branch  0 taken 0%
+branch  1 taken 100%
+    #####:   82:        len = 0;
+    #####:   83:    }
+        -:   84:    else {
+     4206:   85:        len = strlen(str);
+        -:   86:    }
+        -:   87:
+     4206:   88:    return flb_sds_create_len(str, len);
+        -:   89:}
+        -:   90:
+function flb_sds_create_size called 1292 returned 100% blocks executed 100%
+     1292:   91:flb_sds_t flb_sds_create_size(size_t size)
+        -:   92:{
+     1292:   93:    return sds_alloc(size);
+        -:   94:}
+        -:   95:
+        -:   96:/* Increase SDS buffer size 'len' bytes */
+function flb_sds_increase called 695 returned 100% blocks executed 75%
+      695:   97:flb_sds_t flb_sds_increase(flb_sds_t s, size_t len)
+        -:   98:{
+        -:   99:    size_t new_size;
+        -:  100:    struct flb_sds *head;
+        -:  101:    flb_sds_t out;
+        -:  102:    void *tmp;
+        -:  103:
+      695:  104:    out = s;
+      695:  105:    new_size = (FLB_SDS_HEADER_SIZE + flb_sds_alloc(s) + len + 1);
+      695:  106:    head = FLB_SDS_HEADER(s);
+      695:  107:    tmp = flb_realloc(head, new_size);
+      695:  108:    if (!tmp) {
+branch  0 taken 0%
+branch  1 taken 100%
+    #####:  109:        flb_errno();
+    #####:  110:        return NULL;
+        -:  111:    }
+      695:  112:    head = (struct flb_sds *) tmp;
+      695:  113:    head->alloc += len;
+      695:  114:    out = head->buf;
+        -:  115:
+      695:  116:    return out;
+      695:  117:}
+        -:  118:
+function flb_sds_cat called 1716 returned 100% blocks executed 83%
+     1716:  119:flb_sds_t flb_sds_cat(flb_sds_t s, const char *str, int len)
+        -:  120:{
+        -:  121:    size_t avail;
+        -:  122:    struct flb_sds *head;
+     1716:  123:    flb_sds_t tmp = NULL;
+        -:  124:
+     1716:  125:    avail = flb_sds_avail(s);
+     1716:  126:    if (avail < len) {
+branch  0 taken 79%
+branch  1 taken 21%
+      367:  127:        tmp = flb_sds_increase(s, len);
+      367:  128:        if (!tmp) {
+branch  0 taken 0%
+branch  1 taken 100%
+    #####:  129:            return NULL;
+        -:  130:        }
+      367:  131:        s = tmp;
+      367:  132:    }
+     1716:  133:    memcpy((char *) (s + flb_sds_len(s)), str, len);
+        -:  134:
+     1716:  135:    head = FLB_SDS_HEADER(s);
+     1716:  136:    head->len += len;
+     1716:  137:    s[head->len] = '\0';
+        -:  138:
+     1716:  139:    return s;
+     1716:  140:}
+        -:  141:
+        -:  142:
+        -:  143:/*
+        -:  144: * remove empty spaces on left/right from sds buffer 's' and return the new length
+        -:  145: * of the content.
+        -:  146: */
+function flb_sds_trim called 911 returned 100% blocks executed 95%
+      911:  147:int flb_sds_trim(flb_sds_t s)
+        -:  148:{
+        -:  149:    unsigned int i;
+        -:  150:    unsigned int len;
+      911:  151:    char *left = 0, *right = 0;
+        -:  152:    char *buf;
+        -:  153:
+      911:  154:    if (!s) {
+branch  0 taken 99%
+branch  1 taken 1%
+        1:  155:        return -1;
+        -:  156:    }
+        -:  157:
+      910:  158:    len = flb_sds_len(s);
+      910:  159:    if (len == 0) {
+branch  0 taken 100%
+branch  1 taken 0%
+    #####:  160:        return 0;
+        -:  161:    }
+        -:  162:
+      910:  163:    buf = s;
+      910:  164:    left = buf;
+        -:  165:
+        -:  166:    /* left spaces */
+     2719:  167:    while (left) {
+branch  0 taken 0%
+branch  1 taken 100%
+     2719:  168:        if (isspace(*left)) {
+branch  0 taken 67%
+branch  1 taken 33%
+     1809:  169:            left++;
+     1809:  170:        }
+        -:  171:        else {
+      910:  172:            break;
+        -:  173:        }
+        -:  174:    }
+        -:  175:
+      910:  176:    right = buf + (len - 1);
+        -:  177:    /* Validate right v/s left */
+      910:  178:    if (right < left) {
+branch  0 taken 1%
+branch  1 taken 99%
+        1:  179:        buf[0] = '\0';
+        1:  180:        return -1;
+        -:  181:    }
+        -:  182:
+        -:  183:    /* Move back */
+      918:  184:    while (right != buf){
+branch  0 taken 1%
+branch  1 taken 99%
+      917:  185:        if (isspace(*right)) {
+branch  0 taken 1%
+branch  1 taken 99%
+        9:  186:            right--;
+        9:  187:        }
+        -:  188:        else {
+      908:  189:            break;
+        -:  190:        }
+        -:  191:    }
+        -:  192:
+      909:  193:    len = (right - left) + 1;
+     9320:  194:    for (i=0; i<len; i++) {
+branch  0 taken 90%
+branch  1 taken 10%
+     8411:  195:        buf[i] = (char) left[i];
+     8411:  196:    }
+      909:  197:    buf[i] = '\0';
+      909:  198:    flb_sds_len_set(buf, i);
+        -:  199:
+      909:  200:    return i;
+      911:  201:}
+        -:  202:
+function flb_sds_cat_safe called 161 returned 100% blocks executed 75%
+      161:  203:int flb_sds_cat_safe(flb_sds_t *buf, const char *str, int len)
+        -:  204:{
+        -:  205:    flb_sds_t tmp;
+        -:  206:
+      161:  207:    tmp = flb_sds_cat(*buf, str, len);
+      161:  208:    if (!tmp) {
+branch  0 taken 0%
+branch  1 taken 100%
+    #####:  209:        return -1;
+        -:  210:    }
+      161:  211:    *buf = tmp;
+      161:  212:    return 0;
+      161:  213:}
+        -:  214:
+function flb_sds_cat_esc called 0 returned 0% blocks executed 0%
+    #####:  215:flb_sds_t flb_sds_cat_esc(flb_sds_t s, const char *str, int len,
+        -:  216:                                       char *esc, size_t esc_size)
+        -:  217:{
+        -:  218:    size_t avail;
+        -:  219:    struct flb_sds *head;
+    #####:  220:    flb_sds_t tmp = NULL;
+        -:  221:    uint32_t c;
+        -:  222:    int i;
+        -:  223:
+    #####:  224:    avail = flb_sds_avail(s);
+    #####:  225:    if (avail < len) {
+branch  0 never executed
+branch  1 never executed
+    #####:  226:        tmp = flb_sds_increase(s, len);
+    #####:  227:        if (!tmp) {
+branch  0 never executed
+branch  1 never executed
+    #####:  228:            return NULL;
+        -:  229:        }
+    #####:  230:        s = tmp;
+    #####:  231:    }
+    #####:  232:    head = FLB_SDS_HEADER(s);
+        -:  233:
+    #####:  234:    for (i = 0; i < len; i++) {
+branch  0 never executed
+branch  1 never executed
+    #####:  235:        if (flb_sds_avail(s) < 8) {
+branch  0 never executed
+branch  1 never executed
+    #####:  236:            tmp = flb_sds_increase(s, 8);
+    #####:  237:            if (tmp == NULL) {
+branch  0 never executed
+branch  1 never executed
+    #####:  238:                return NULL;
+        -:  239:            }
+    #####:  240:            s = tmp;
+    #####:  241:            head = FLB_SDS_HEADER(s);
+    #####:  242:        }
+    #####:  243:        c = (unsigned char) str[i];
+    #####:  244:        if (esc != NULL && c < esc_size && esc[c] != 0) {
+branch  0 never executed
+branch  1 never executed
+branch  2 never executed
+branch  3 never executed
+branch  4 never executed
+branch  5 never executed
+    #####:  245:            s[head->len++] = '\\';
+    #####:  246:            s[head->len++] = esc[c];
+    #####:  247:        }
+        -:  248:        else {
+    #####:  249:            s[head->len++] = c;
+        -:  250:        }
+    #####:  251:    }
+        -:  252:
+    #####:  253:    s[head->len] = '\0';
+        -:  254:
+    #####:  255:    return s;
+    #####:  256:}
+        -:  257:
+        -:  258:
+function flb_sds_copy called 807 returned 100% blocks executed 50%
+      807:  259:flb_sds_t flb_sds_copy(flb_sds_t s, const char *str, int len)
+        -:  260:{
+        -:  261:    size_t avail;
+        -:  262:    struct flb_sds *head;
+      807:  263:    flb_sds_t tmp = NULL;
+        -:  264:
+      807:  265:    avail = flb_sds_alloc(s);
+      807:  266:    if (avail < len) {
+branch  0 taken 100%
+branch  1 taken 0%
+    #####:  267:        tmp = flb_sds_increase(s, len);
+    #####:  268:        if (!tmp) {
+branch  0 never executed
+branch  1 never executed
+    #####:  269:            return NULL;
+        -:  270:        }
+    #####:  271:        s = tmp;
+    #####:  272:    }
+      807:  273:    memcpy((char *) s, str, len);
+        -:  274:
+      807:  275:    head = FLB_SDS_HEADER(s);
+      807:  276:    head->len = len;
+      807:  277:    s[head->len] = '\0';
+        -:  278:
+      807:  279:    return s;
+      807:  280:}
+        -:  281:
+function flb_sds_cat_utf8 called 3 returned 100% blocks executed 68%
+        3:  282:flb_sds_t flb_sds_cat_utf8 (flb_sds_t *sds, const char *str, int str_len)
+        -:  283:{
+        -:  284:    static const char int2hex[] = "0123456789abcdef";
+        -:  285:    int i;
+        -:  286:    int b;
+        -:  287:    int ret;
+        -:  288:    int hex_bytes;
+        -:  289:    uint32_t cp;
+        3:  290:    uint32_t state = 0;
+        -:  291:    unsigned char c;
+        -:  292:    const uint8_t *p;
+        -:  293:    struct flb_sds *head;
+        -:  294:    flb_sds_t tmp;
+        -:  295:    flb_sds_t s;
+        -:  296:
+        3:  297:    s = *sds;
+        3:  298:    head = FLB_SDS_HEADER(s);
+        -:  299:
+        3:  300:    if (flb_sds_avail(s) <= str_len) {
+branch  0 taken 67%
+branch  1 taken 33%
+        1:  301:        tmp = flb_sds_increase(s, str_len);
+        1:  302:        if (tmp == NULL) {
+branch  0 taken 100%
+branch  1 taken 0%
+    #####:  303:            return NULL;
+        -:  304:        }
+        1:  305:        *sds = s = tmp;
+        1:  306:        head = FLB_SDS_HEADER(s);
+        1:  307:    }
+        -:  308:
+       15:  309:    for (i = 0; i < str_len; i++) {
+branch  0 taken 20%
+branch  1 taken 80%
+       12:  310:        if (flb_sds_avail(s) < 8) {
+branch  0 taken 92%
+branch  1 taken 8%
+        1:  311:            tmp = flb_sds_increase(s, 8);
+        1:  312:            if (tmp == NULL) {
+branch  0 taken 100%
+branch  1 taken 0%
+    #####:  313:                return NULL;
+        -:  314:            }
+        1:  315:            *sds = s = tmp;
+        1:  316:            head = FLB_SDS_HEADER(s);
+        1:  317:        }
+        -:  318:
+       12:  319:        c = (unsigned char)str[i];
+       12:  320:        if (c == '\\' || c == '"') {
+branch  0 taken 100%
+branch  1 taken 0%
+branch  2 taken 0%
+branch  3 taken 100%
+    #####:  321:            s[head->len++] = '\\';
+    #####:  322:            s[head->len++] = c;
+    #####:  323:        }
+       12:  324:        else if (c >= '\b' && c <= '\r') {
+branch  0 taken 100%
+branch  1 taken 0%
+branch  2 taken 100%
+branch  3 taken 0%
+    #####:  325:            s[head->len++] = '\\';
+    #####:  326:            switch (c) {
+branch  0 never executed
+branch  1 never executed
+branch  2 never executed
+branch  3 never executed
+branch  4 never executed
+branch  5 never executed
+branch  6 never executed
+        -:  327:            case '\n':
+    #####:  328:                s[head->len++] = 'n';
+    #####:  329:                break;
+        -:  330:            case '\t':
+    #####:  331:                s[head->len++] = 't';
+    #####:  332:                break;
+        -:  333:            case '\b':
+    #####:  334:                s[head->len++] = 'b';
+    #####:  335:                break;
+        -:  336:            case '\f':
+    #####:  337:                s[head->len++] = 'f';
+    #####:  338:                break;
+        -:  339:            case '\r':
+    #####:  340:                s[head->len++] = 'r';
+    #####:  341:                break;
+        -:  342:            case '\v':
+    #####:  343:                s[head->len++] = 'u';
+    #####:  344:                s[head->len++] = '0';
+    #####:  345:                s[head->len++] = '0';
+    #####:  346:                s[head->len++] = '0';
+    #####:  347:                s[head->len++] = 'b';
+    #####:  348:                break;
+        -:  349:            }
+    #####:  350:        }
+       12:  351:        else if (c < 32 || c == 0x7f) {
+branch  0 taken 100%
+branch  1 taken 0%
+branch  2 taken 0%
+branch  3 taken 100%
+    #####:  352:            s[head->len++] = '\\';
+    #####:  353:            s[head->len++] = 'u';
+    #####:  354:            s[head->len++] = '0';
+    #####:  355:            s[head->len++] = '0';
+    #####:  356:            s[head->len++] = int2hex[ (unsigned char) ((c & 0xf0) >> 4)];
+    #####:  357:            s[head->len++] = int2hex[ (unsigned char) (c & 0x0f)];
+    #####:  358:        }
+       12:  359:        else if (c >= 0x80) {
+branch  0 taken 17%
+branch  1 taken 83%
+        2:  360:            hex_bytes = flb_utf8_len(str + i);
+        2:  361:            state = FLB_UTF8_ACCEPT;
+        2:  362:            cp = 0;
+        7:  363:            for (b = 0; b < hex_bytes; b++) {
+branch  0 taken 0%
+branch  1 taken 100%
+        7:  364:                p = (const unsigned char *) str + i + b;
+        7:  365:                if (p >= (unsigned char *) (str + str_len)) {
+branch  0 taken 100%
+branch  1 taken 0%
+    #####:  366:                    break;
+        -:  367:                }
+        7:  368:                ret = flb_utf8_decode(&state, &cp, *p);
+        7:  369:                if (ret == 0) {
+branch  0 taken 71%
+branch  1 taken 29%
+        2:  370:                    break;
+        -:  371:                }
+        5:  372:            }
+        -:  373:
+        2:  374:            if (state != FLB_UTF8_ACCEPT) {
+branch  0 taken 100%
+branch  1 taken 0%
+        -:  375:                /* Invalid UTF-8 hex, just skip utf-8 bytes */
+    #####:  376:                flb_warn("[pack] invalid UTF-8 bytes, skipping");
+branch  0 never executed
+branch  1 never executed
+    #####:  377:                break;
+        -:  378:            }
+        -:  379:
+        2:  380:            s[head->len++] = '\\';
+        2:  381:            s[head->len++] = 'u';
+        2:  382:            if (cp > 0xFFFF) {
+branch  0 taken 50%
+branch  1 taken 50%
+        1:  383:                c = (unsigned char) ((cp & 0xf00000) >> 20);
+        1:  384:                if (c > 0) {
+branch  0 taken 0%
+branch  1 taken 100%
+    #####:  385:                    s[head->len++] = int2hex[c];
+    #####:  386:                }
+        1:  387:                c = (unsigned char) ((cp & 0x0f0000) >> 16);
+        1:  388:                if (c > 0) {
+branch  0 taken 100%
+branch  1 taken 0%
+        1:  389:                    s[head->len++] = int2hex[c];
+        1:  390:                }
+        1:  391:            }
+        2:  392:            s[head->len++] = int2hex[ (unsigned char) ((cp & 0xf000) >> 12)];
+        2:  393:            s[head->len++] = int2hex[ (unsigned char) ((cp & 0x0f00) >> 8)];
+        2:  394:            s[head->len++] = int2hex[ (unsigned char) ((cp & 0xf0) >> 4)];
+        2:  395:            s[head->len++] = int2hex[ (unsigned char) (cp & 0x0f)];
+        2:  396:            i += (hex_bytes - 1);
+        2:  397:        }
+        -:  398:        else {
+       10:  399:            s[head->len++] = c;
+        -:  400:        }
+       12:  401:    }
+        -:  402:
+        3:  403:    s[head->len] = '\0';
+        -:  404:
+        3:  405:    return s;
+        3:  406:}
+        -:  407:
+function flb_sds_printf called 3510 returned 100% blocks executed 60%
+     3510:  408:flb_sds_t flb_sds_printf(flb_sds_t *sds, const char *fmt, ...)
+        -:  409:{
+        -:  410:    va_list ap;
+     3510:  411:    int len = strlen(fmt)*2;
+        -:  412:    int size;
+     3510:  413:    flb_sds_t tmp = NULL;
+        -:  414:    flb_sds_t s;
+        -:  415:    struct flb_sds *head;
+        -:  416:
+     3510:  417:    if (len < 64) len = 64;
+branch  0 taken 1%
+branch  1 taken 99%
+        -:  418:
+     3510:  419:    s = *sds;
+     3510:  420:    if (flb_sds_avail(s)< len) {
+branch  0 taken 96%
+branch  1 taken 4%
+      151:  421:        tmp = flb_sds_increase(s, len);
+      151:  422:        if (!tmp) {
+branch  0 taken 100%
+branch  1 taken 0%
+    #####:  423:            return NULL;
+        -:  424:        }
+      151:  425:        *sds = s = tmp;
+      151:  426:    }
+        -:  427:
+     3510:  428:    va_start(ap, fmt);
+     3510:  429:    size = vsnprintf((char *) (s + flb_sds_len(s)), flb_sds_avail(s), fmt, ap);
+     3510:  430:    if (size < 0) {
+branch  0 taken 100%
+branch  1 taken 0%
+    #####:  431:        flb_warn("[%s] buggy vsnprintf return %d", __FUNCTION__, size);
+branch  0 never executed
+branch  1 never executed
+    #####:  432:        va_end(ap);
+    #####:  433:        return NULL;
+        -:  434:    }
+     3510:  435:    va_end(ap);
+        -:  436:
+     3510:  437:    if (size > flb_sds_avail(s)) {
+branch  0 taken 99%
+branch  1 taken 1%
+        2:  438:        tmp = flb_sds_increase(s, size);
+        2:  439:        if (!tmp) {
+branch  0 taken 100%
+branch  1 taken 0%
+    #####:  440:            return NULL;
+        -:  441:        }
+        2:  442:        *sds = s = tmp;
+        -:  443:
+        2:  444:        va_start(ap, fmt);
+        2:  445:        size = vsnprintf((char *) (s + flb_sds_len(s)), flb_sds_avail(s), fmt, ap);
+        2:  446:        if (size > flb_sds_avail(s)) {
+branch  0 taken 0%
+branch  1 taken 100%
+    #####:  447:            flb_warn("[%s] vsnprintf is insatiable ", __FUNCTION__);
+branch  0 never executed
+branch  1 never executed
+    #####:  448:            va_end(ap);
+    #####:  449:            return NULL;
+        -:  450:        }
+        2:  451:        va_end(ap);
+        2:  452:    }
+        -:  453:
+     3510:  454:    head = FLB_SDS_HEADER(s);
+     3510:  455:    head->len += size;
+     3510:  456:    s[head->len] = '\0';
+        -:  457:
+     3510:  458:    return s;
+     3510:  459:}
+        -:  460:
+function flb_sds_destroy called 10635 returned 100% blocks executed 100%
+    10635:  461:void flb_sds_destroy(flb_sds_t s)
+        -:  462:{
+        -:  463:    struct flb_sds *head;
+        -:  464:
+    10635:  465:    if (!s) {
+branch  0 taken 1%
+branch  1 taken 99%
+       15:  466:        return;
+        -:  467:    }
+        -:  468:
+    10620:  469:    head = FLB_SDS_HEADER(s);
+    10620:  470:    flb_free(head);
+    10635:  471:}
+        -:  472:
+        -:  473:/*
+        -:  474: * flb_sds_snprintf is a wrapper of snprintf.
+        -:  475: * The difference is that this function can increase the buffer of flb_sds_t.
+        -:  476: */
+function flb_sds_snprintf called 0 returned 0% blocks executed 0%
+    #####:  477:int flb_sds_snprintf(flb_sds_t *str, size_t size, const char *fmt, ...)
+        -:  478:{
+        -:  479:    va_list va;
+        -:  480:    flb_sds_t tmp;
+    #####:  481:    int ret;
+        -:  482:
+        -:  483: retry_snprintf:
+    #####:  484:    va_start(va, fmt);
+    #####:  485:    ret = vsnprintf(*str, size, fmt, va);
+    #####:  486:    if (ret > size) {
+branch  0 never executed
+branch  1 never executed
+    #####:  487:        tmp = flb_sds_increase(*str, ret-size);
+    #####:  488:        if (tmp == NULL) {
+branch  0 never executed
+branch  1 never executed
+    #####:  489:            return -1;
+        -:  490:        }
+    #####:  491:        *str = tmp;
+    #####:  492:        size = ret;
+    #####:  493:        va_end(va);
+    #####:  494:        goto retry_snprintf;
+        -:  495:    }
+    #####:  496:    va_end(va);
+        -:  497:
+    #####:  498:    flb_sds_len_set(*str, ret);
+    #####:  499:    return ret;
+    #####:  500:}

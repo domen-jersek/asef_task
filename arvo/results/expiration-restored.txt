@@ -1,0 +1,85 @@
+Internal ctest changing into directory: /src/fluent-bit/build
+Test project /src/fluent-bit/build
+    Start 41: flb-it-aws_credentials_sts
+1/2 Test #41: flb-it-aws_credentials_sts .......***Failed    0.03 sec
+Test test_flb_sts_session_name...               [ OK ]
+Test test_sts_uri...                            [ OK ]
+Test process_sts_response...                    [2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[ OK ]
+Test eks_credential_provider...                 [2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[ FAILED ]
+  aws_credentials_sts.c:475: Check g_request_count == 2... failed
+Test eks_credential_provider_random_session_name... [2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[ FAILED ]
+  aws_credentials_sts.c:550: Check g_request_count == 2... failed
+Test test_eks_provider_unexpected_api_response... [2026/12/10 11:31:34] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 11:31:34] [error] [aws_credentials] Failed to parse response from STS
+[2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 11:31:34] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 11:31:34] [error] [aws_credentials] Failed to parse response from STS
+[2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 11:31:34] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 11:31:34] [error] [aws_credentials] Failed to parse response from STS
+[ OK ]
+Test eks_credential_provider_api_error...       [2026/12/10 11:31:34] [error] [aws_credentials] STS assume role request failed
+[2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 11:31:34] [error] [aws_credentials] STS assume role request failed
+[2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 11:31:34] [error] [aws_credentials] STS assume role request failed
+[ OK ]
+Test sts_credential_provider...                 [2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-11-09T13:34:41Z' is less than 5 minutes in the future.
+[2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-11-09T13:34:41Z' is less than 5 minutes in the future.
+[2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-11-09T13:34:41Z' is less than 5 minutes in the future.
+[ FAILED ]
+  aws_credentials_sts.c:758: Check g_request_count == 2... failed
+Test sts_credential_provider_api_error...       [2026/12/10 11:31:34] [error] [aws_credentials] STS assume role request failed
+[2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 11:31:34] [error] [aws_credentials] STS assume role request failed
+[2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 11:31:34] [error] [aws_credentials] STS assume role request failed
+[ OK ]
+Test sts_credential_provider_unexpected_api_response... [2026/12/10 11:31:34] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 11:31:34] [error] [aws_credentials] Failed to parse response from STS
+[2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 11:31:34] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 11:31:34] [error] [aws_credentials] Failed to parse response from STS
+[2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 11:31:34] [error] [aws_credentials] Could not find '<SecretAccessKey>' node in sts response
+[2026/12/10 11:31:34] [error] [aws_credentials] Failed to parse response from STS
+[ OK ]
+FAILED: 3 of 10 unit tests have failed.
+
+    Start 42: flb-it-aws_credentials_http
+2/2 Test #42: flb-it-aws_credentials_http ......***Failed    0.01 sec
+Test test_http_provider...                      [2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[2026/12/10 11:31:34] [ warn] [aws_credentials] Credential expiration '2025-10-24T23:00:23Z' is less than 5 minutes in the future.
+[ FAILED ]
+  aws_credentials_http.c:246: Check g_request_count == 2... failed
+Test test_http_provider_error_case...           [2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[ OK ]
+Test test_http_provider_malformed_response...   [2026/12/10 11:31:34] [error] [aws_credentials] Could not parse credentials response - invalid JSON.
+[2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 11:31:34] [error] [aws_credentials] Could not parse credentials response - invalid JSON.
+[2026/12/10 11:31:34] [ warn] [aws_credentials] No cached credentials are available and a credential refresh is already in progress. The current co-routine will retry.
+[2026/12/10 11:31:34] [error] [aws_credentials] Could not parse credentials response - invalid JSON.
+[ OK ]
+FAILED: 1 of 3 unit tests has failed.
+
+
+0% tests passed, 2 tests failed out of 2
+
+Label Time Summary:
+internal    =   0.04 sec*proc (2 tests)
+
+Total Test time (real) =   0.05 sec
+
+The following tests FAILED:
+	 41 - flb-it-aws_credentials_sts (Failed)
+	 42 - flb-it-aws_credentials_http (Failed)
+Errors while running CTest

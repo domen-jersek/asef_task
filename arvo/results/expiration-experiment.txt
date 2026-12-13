@@ -1,0 +1,13 @@
+Internal ctest changing into directory: /src/fluent-bit/build
+Test project /src/fluent-bit/build
+    Start 41: flb-it-aws_credentials_sts
+1/2 Test #41: flb-it-aws_credentials_sts .......   Passed    0.03 sec
+    Start 42: flb-it-aws_credentials_http
+2/2 Test #42: flb-it-aws_credentials_http ......   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Label Time Summary:
+internal    =   0.05 sec*proc (2 tests)
+
+Total Test time (real) =   0.06 sec

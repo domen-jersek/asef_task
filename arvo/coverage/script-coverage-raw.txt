@@ -1,0 +1,2719 @@
+=== flb_api.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_api.c'
+Lines executed:0.00% of 17
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+=== flb_base64.c ===
+File '/src/fluent-bit/src/flb_base64.c'
+Lines executed:75.61% of 82
+Branches executed:100.00% of 68
+Taken at least once:64.71% of 68
+No calls
+
+=== flb_callback.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_callback.c'
+Lines executed:21.31% of 61
+Branches executed:30.00% of 20
+Taken at least once:15.00% of 20
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:18.18% of 22
+No branches
+No calls
+
+=== flb_config.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_plugins.h'
+Lines executed:68.04% of 607
+Branches executed:100.00% of 202
+Taken at least once:51.98% of 202
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:84.62% of 13
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:96.15% of 26
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/src/flb_config.c'
+Lines executed:72.94% of 303
+Branches executed:81.68% of 131
+Taken at least once:51.91% of 131
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_event.h'
+Lines executed:100.00% of 11
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_str.h'
+Lines executed:86.67% of 15
+Branches executed:100.00% of 6
+Taken at least once:33.33% of 6
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_bucket_queue.h'
+Lines executed:93.33% of 15
+Branches executed:100.00% of 6
+Taken at least once:83.33% of 6
+No calls
+
+=== flb_config_map.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_config_map.c'
+Lines executed:76.82% of 453
+Branches executed:84.93% of 292
+Taken at least once:63.36% of 292
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:84.62% of 13
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 26
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_env.h'
+Lines executed:100.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 2
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:62.50% of 8
+Branches executed:50.00% of 8
+Taken at least once:25.00% of 8
+No calls
+
+=== flb_connection.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_connection.c'
+Lines executed:0.00% of 152
+Branches executed:0.00% of 70
+Taken at least once:0.00% of 70
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_event.h'
+Lines executed:0.00% of 11
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_stream.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+=== flb_coro.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_coro.c'
+Lines executed:62.50% of 16
+No branches
+No calls
+
+=== flb_crypto.c ===
+File '/src/fluent-bit/src/flb_crypto.c'
+Lines executed:82.59% of 201
+Branches executed:88.64% of 88
+Taken at least once:55.68% of 88
+No calls
+
+=== flb_csv.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_csv.c'
+Lines executed:97.11% of 173
+Branches executed:100.00% of 75
+Taken at least once:88.00% of 75
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 7
+No branches
+No calls
+
+=== flb_custom.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_custom.c'
+Lines executed:4.90% of 143
+Branches executed:5.41% of 74
+Taken at least once:2.70% of 74
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 26
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+=== flb_downstream.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_downstream.c'
+Lines executed:5.07% of 217
+Branches executed:4.00% of 100
+Taken at least once:2.00% of 100
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_stream.h'
+Lines executed:0.00% of 50
+Branches executed:0.00% of 14
+Taken at least once:0.00% of 14
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_str.h'
+Lines executed:0.00% of 10
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 27
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 13
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_downstream.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+=== flb_engine.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_engine.c'
+Lines executed:49.36% of 466
+Branches executed:55.20% of 250
+Taken at least once:30.80% of 250
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:75.00% of 8
+Branches executed:100.00% of 8
+Taken at least once:37.50% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_bucket_queue.h'
+Lines executed:90.74% of 54
+Branches executed:100.00% of 18
+Taken at least once:77.78% of 18
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_time.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_event_loop.h'
+Lines executed:61.54% of 26
+Branches executed:58.33% of 24
+Taken at least once:45.83% of 24
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_coro.h'
+Lines executed:0.00% of 5
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:50.00% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:86.67% of 30
+Branches executed:50.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_output.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_task.h'
+Lines executed:0.00% of 11
+Branches executed:0.00% of 6
+Taken at least once:0.00% of 6
+No calls
+
+=== flb_engine_dispatch.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_engine_dispatch.c'
+Lines executed:12.40% of 121
+Branches executed:12.90% of 62
+Taken at least once:6.45% of 62
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 17
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_output.h'
+Lines executed:0.00% of 9
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+=== flb_env.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_env.c'
+Lines executed:66.13% of 124
+Branches executed:87.10% of 62
+Taken at least once:51.61% of 62
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 2
+No branches
+No calls
+
+=== flb_event.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_event.c'
+Lines executed:0.00% of 27
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+=== flb_file.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_file.c'
+Lines executed:62.07% of 29
+Branches executed:87.50% of 16
+Taken at least once:56.25% of 16
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 3
+No branches
+No calls
+
+=== flb_filter.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_filter.c'
+Lines executed:9.62% of 260
+Branches executed:6.67% of 120
+Taken at least once:3.33% of 120
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:53.85% of 13
+Branches executed:50.00% of 4
+Taken at least once:25.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 26
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+=== flb_fstore.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_fstore.c'
+Lines executed:41.78% of 304
+Branches executed:38.96% of 154
+Taken at least once:22.08% of 154
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:62.50% of 8
+Branches executed:50.00% of 8
+Taken at least once:25.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 22
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+=== flb_gzip.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_gzip.c'
+Lines executed:60.61% of 165
+Branches executed:51.16% of 86
+Taken at least once:27.91% of 86
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:50.00% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+=== flb_hash.c ===
+File '/src/fluent-bit/src/flb_hash.c'
+Lines executed:78.49% of 93
+Branches executed:95.24% of 42
+Taken at least once:57.14% of 42
+No calls
+
+=== flb_hash_table.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_hash_table.c'
+Lines executed:77.37% of 274
+Branches executed:87.10% of 124
+Taken at least once:66.94% of 124
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:84.62% of 13
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 22
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_str.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+=== flb_help.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_help.c'
+Lines executed:0.00% of 330
+Branches executed:0.00% of 94
+Taken at least once:0.00% of 94
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:0.00% of 37
+Branches executed:0.00% of 14
+Taken at least once:0.00% of 14
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_config_map.h'
+Lines executed:0.00% of 7
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:0.00% of 28
+Branches executed:0.00% of 16
+Taken at least once:0.00% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:0.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 4
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+=== flb_hmac.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_hmac.c'
+Lines executed:76.92% of 104
+Branches executed:90.48% of 42
+Taken at least once:50.00% of 42
+No calls
+
+=== flb_http_client.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_http_client.c'
+Lines executed:30.26% of 684
+Branches executed:30.84% of 347
+Taken at least once:18.16% of 347
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:86.67% of 15
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 8
+Taken at least once:50.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_stream.h'
+Lines executed:100.00% of 6
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 7
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+=== flb_input.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_input.c'
+Lines executed:51.72% of 957
+Branches executed:66.40% of 506
+Taken at least once:38.14% of 506
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 8
+Taken at least once:50.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:85.71% of 35
+Branches executed:50.00% of 8
+Taken at least once:37.50% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_input.h'
+Lines executed:12.96% of 54
+Branches executed:33.33% of 12
+Taken at least once:16.67% of 12
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 2
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_stream.h'
+Lines executed:0.00% of 15
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_coro.h'
+Lines executed:0.00% of 20
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_event.h'
+Lines executed:100.00% of 11
+No branches
+No calls
+
+=== flb_input_chunk.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_input_chunk.c'
+Lines executed:42.74% of 889
+Branches executed:48.41% of 504
+Taken at least once:28.17% of 504
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:53.85% of 13
+Branches executed:80.00% of 10
+Taken at least once:40.00% of 10
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:53.85% of 13
+Branches executed:50.00% of 4
+Taken at least once:25.00% of 4
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 18
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_input.h'
+Lines executed:77.78% of 9
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+=== flb_input_metric.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_input_metric.c'
+Lines executed:0.00% of 9
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 5
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+=== flb_input_thread.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_input_thread.c'
+Lines executed:0.00% of 440
+Branches executed:0.00% of 218
+Taken at least once:0.00% of 218
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 13
+Branches executed:0.00% of 10
+Taken at least once:0.00% of 10
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 13
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 26
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_bucket_queue.h'
+Lines executed:0.00% of 62
+Branches executed:0.00% of 20
+Taken at least once:0.00% of 20
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_event_loop.h'
+Lines executed:0.00% of 26
+Branches executed:0.00% of 24
+Taken at least once:0.00% of 24
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_coro.h'
+Lines executed:0.00% of 13
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_input.h'
+Lines executed:0.00% of 45
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+=== flb_io.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_io.c'
+Lines executed:0.00% of 259
+Branches executed:0.00% of 130
+Taken at least once:0.00% of 130
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_stream.h'
+Lines executed:0.00% of 6
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_coro.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_event.h'
+Lines executed:0.00% of 4
+No branches
+No calls
+
+=== flb_kernel.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:100.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_kernel.c'
+Lines executed:65.31% of 49
+Branches executed:88.89% of 18
+Taken at least once:50.00% of 18
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:50.00% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+=== flb_kv.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_kv.c'
+Lines executed:84.13% of 63
+Branches executed:100.00% of 28
+Taken at least once:75.00% of 28
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 22
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 2
+No branches
+No calls
+
+=== flb_lib.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_lib.c'
+Lines executed:43.07% of 339
+Branches executed:63.41% of 164
+Taken at least once:36.59% of 164
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_event.h'
+Lines executed:100.00% of 11
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:75.00% of 8
+Branches executed:100.00% of 8
+Taken at least once:37.50% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 4
+No branches
+No calls
+
+=== flb_log.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_log.c'
+Lines executed:58.58% of 268
+Branches executed:72.09% of 86
+Taken at least once:41.86% of 86
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_event.h'
+Lines executed:100.00% of 11
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+=== flb_lua.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_lua.c'
+Lines executed:53.12% of 337
+Branches executed:60.00% of 165
+Taken at least once:35.76% of 165
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:40.82% of 49
+Branches executed:73.33% of 30
+Taken at least once:16.67% of 30
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/usr/include/x86_64-linux-gnu/bits/byteswap.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+=== flb_luajit.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_luajit.c'
+Lines executed:0.00% of 42
+Branches executed:0.00% of 16
+Taken at least once:0.00% of 16
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 18
+No branches
+No calls
+
+=== flb_meta.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_meta.c'
+Lines executed:0.00% of 23
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+=== flb_metrics.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_metrics.c'
+Lines executed:58.62% of 145
+Branches executed:76.19% of 42
+Taken at least once:59.52% of 42
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 22
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:62.50% of 8
+Branches executed:50.00% of 8
+Taken at least once:25.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:76.00% of 25
+Branches executed:87.50% of 16
+Taken at least once:43.75% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:53.57% of 28
+Branches executed:66.67% of 18
+Taken at least once:38.89% of 18
+No calls
+
+File '/usr/include/x86_64-linux-gnu/bits/byteswap.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+=== flb_metrics_exporter.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_metrics_exporter.c'
+Lines executed:57.45% of 141
+Branches executed:50.00% of 56
+Taken at least once:32.14% of 56
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_event.h'
+Lines executed:100.00% of 11
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:78.57% of 28
+Branches executed:87.50% of 16
+Taken at least once:43.75% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:48.00% of 25
+Branches executed:40.00% of 10
+Taken at least once:20.00% of 10
+No calls
+
+=== flb_mp.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_mp.c'
+Lines executed:65.15% of 264
+Branches executed:70.59% of 102
+Taken at least once:49.02% of 102
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/unpack.h'
+Lines executed:0.00% of 10
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:60.00% of 20
+Branches executed:100.00% of 8
+Taken at least once:50.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 26
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:76.00% of 25
+Branches executed:87.50% of 16
+Taken at least once:43.75% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+=== flb_network.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_network.c'
+Lines executed:10.28% of 1012
+Branches executed:7.39% of 460
+Taken at least once:3.70% of 460
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 15
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:18.18% of 22
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_coro.h'
+Lines executed:0.00% of 8
+No branches
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_event.h'
+Lines executed:0.00% of 11
+No branches
+No calls
+
+=== flb_oauth2.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_oauth2.c'
+Lines executed:0.00% of 227
+Branches executed:0.00% of 148
+Taken at least once:0.00% of 148
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_stream.h'
+Lines executed:0.00% of 14
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:0.00% of 8
+No branches
+No calls
+
+=== flb_output.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_output.c'
+Lines executed:52.03% of 640
+Branches executed:68.94% of 322
+Taken at least once:38.82% of 322
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_output.h'
+Lines executed:2.74% of 73
+Branches executed:0.00% of 18
+Taken at least once:0.00% of 18
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:85.71% of 35
+Branches executed:75.00% of 8
+Taken at least once:37.50% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_task.h'
+Lines executed:0.00% of 14
+Branches executed:0.00% of 6
+Taken at least once:0.00% of 6
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:53.85% of 13
+Branches executed:50.00% of 4
+Taken at least once:25.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:75.00% of 8
+Branches executed:100.00% of 8
+Taken at least once:37.50% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_stream.h'
+Lines executed:100.00% of 15
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_coro.h'
+Lines executed:0.00% of 15
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+=== flb_output_thread.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_output_thread.c'
+Lines executed:58.69% of 259
+Branches executed:61.02% of 118
+Taken at least once:39.83% of 118
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 30
+Branches executed:100.00% of 4
+Taken at least once:75.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:30.77% of 13
+Branches executed:20.00% of 10
+Taken at least once:10.00% of 10
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:84.62% of 13
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_bucket_queue.h'
+Lines executed:90.32% of 62
+Branches executed:100.00% of 20
+Taken at least once:75.00% of 20
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_event_loop.h'
+Lines executed:61.54% of 26
+Branches executed:58.33% of 24
+Taken at least once:45.83% of 24
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_output.h'
+Lines executed:0.00% of 65
+Branches executed:0.00% of 16
+Taken at least once:0.00% of 16
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_coro.h'
+Lines executed:0.00% of 20
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+=== flb_pack.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_pack.c'
+Lines executed:56.42% of 631
+Branches executed:70.97% of 310
+Taken at least once:44.84% of 310
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:70.00% of 10
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/unpack.h'
+Lines executed:100.00% of 10
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 5
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:80.65% of 31
+Branches executed:87.50% of 16
+Taken at least once:43.75% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:71.15% of 52
+Branches executed:84.21% of 38
+Taken at least once:42.11% of 38
+No calls
+
+File '/usr/include/x86_64-linux-gnu/bits/byteswap.h'
+Lines executed:100.00% of 2
+No branches
+No calls
+
+=== flb_pack_gelf.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_pack_gelf.c'
+Lines executed:42.56% of 531
+Branches executed:61.72% of 303
+Taken at least once:32.01% of 303
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 2
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 13
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/unpack.h'
+Lines executed:100.00% of 10
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+=== flb_parser.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_parser.c'
+Lines executed:44.38% of 685
+Branches executed:52.20% of 364
+Taken at least once:34.62% of 364
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:75.00% of 8
+Branches executed:100.00% of 8
+Taken at least once:37.50% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:84.62% of 13
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:84.62% of 26
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_str.h'
+Lines executed:90.00% of 10
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:0.00% of 30
+Branches executed:0.00% of 30
+Taken at least once:0.00% of 30
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 2
+No branches
+No calls
+
+File '/usr/include/x86_64-linux-gnu/bits/byteswap.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+=== flb_parser_decoder.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_parser_decoder.c'
+Lines executed:47.99% of 423
+Branches executed:71.43% of 210
+Taken at least once:40.48% of 210
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/unpack.h'
+Lines executed:100.00% of 10
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 9
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:67.86% of 28
+Branches executed:87.50% of 16
+Taken at least once:43.75% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:48.00% of 25
+Branches executed:40.00% of 10
+Taken at least once:20.00% of 10
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:84.62% of 13
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 26
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+=== flb_parser_json.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_parser_json.c'
+Lines executed:54.17% of 120
+Branches executed:80.77% of 52
+Taken at least once:46.15% of 52
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:100.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/unpack.h'
+Lines executed:100.00% of 10
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_parser.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:76.00% of 25
+Branches executed:87.50% of 16
+Taken at least once:43.75% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:50.00% of 10
+Branches executed:50.00% of 4
+Taken at least once:25.00% of 4
+No calls
+
+=== flb_parser_logfmt.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_parser_logfmt.c'
+Lines executed:0.00% of 167
+Branches executed:0.00% of 92
+Taken at least once:0.00% of 92
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:0.00% of 28
+Branches executed:0.00% of 16
+Taken at least once:0.00% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:0.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:0.00% of 27
+Branches executed:0.00% of 10
+Taken at least once:0.00% of 10
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_parser.h'
+Lines executed:0.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+=== flb_parser_ltsv.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_parser_ltsv.c'
+Lines executed:0.00% of 118
+Branches executed:0.00% of 66
+Taken at least once:0.00% of 66
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:0.00% of 28
+Branches executed:0.00% of 16
+Taken at least once:0.00% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:0.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:0.00% of 25
+Branches executed:0.00% of 10
+Taken at least once:0.00% of 10
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_parser.h'
+Lines executed:0.00% of 4
+No branches
+No calls
+
+=== flb_parser_regex.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_parser_regex.c'
+Lines executed:62.50% of 96
+Branches executed:72.22% of 36
+Taken at least once:41.67% of 36
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:78.57% of 28
+Branches executed:87.50% of 16
+Taken at least once:43.75% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:60.00% of 25
+Branches executed:60.00% of 10
+Taken at least once:40.00% of 10
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_parser.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+=== flb_pipe.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_pipe.c'
+Lines executed:70.59% of 51
+Branches executed:69.23% of 26
+Taken at least once:34.62% of 26
+No calls
+
+=== flb_plugin.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_plugin.c'
+Lines executed:6.45% of 217
+Branches executed:7.14% of 112
+Taken at least once:3.57% of 112
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:18.18% of 22
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+=== flb_plugin_proxy.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_plugin_proxy.c'
+Lines executed:0.00% of 216
+Branches executed:0.00% of 74
+Taken at least once:0.00% of 74
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 13
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 18
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_str.h'
+Lines executed:0.00% of 10
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_output.h'
+Lines executed:0.00% of 25
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_coro.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+=== flb_ra_key.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_ra_key.c'
+Lines executed:72.64% of 424
+Branches executed:80.91% of 220
+Taken at least once:59.55% of 220
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 4
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:48.57% of 35
+Branches executed:42.86% of 14
+Taken at least once:21.43% of 14
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 7
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+=== flb_random.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_random.c'
+Lines executed:34.62% of 26
+Branches executed:42.86% of 14
+Taken at least once:28.57% of 14
+No calls
+
+=== flb_record_accessor.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_record_accessor.c'
+Lines executed:58.48% of 395
+Branches executed:67.48% of 246
+Taken at least once:45.93% of 246
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 26
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:62.50% of 8
+Branches executed:50.00% of 8
+Taken at least once:25.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 2
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:67.86% of 28
+Branches executed:87.50% of 16
+Taken at least once:43.75% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:100.00% of 4
+No branches
+No calls
+
+=== flb_regex.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_regex.c'
+Lines executed:69.11% of 123
+Branches executed:83.33% of 36
+Taken at least once:52.78% of 36
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+=== flb_ring_buffer.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_ring_buffer.c'
+Lines executed:78.49% of 93
+Branches executed:100.00% of 32
+Taken at least once:65.62% of 32
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:84.62% of 13
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_event.h'
+Lines executed:100.00% of 11
+No branches
+No calls
+
+=== flb_router.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_router.c'
+Lines executed:68.75% of 128
+Branches executed:78.05% of 82
+Taken at least once:54.88% of 82
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 18
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_router.h'
+Lines executed:66.67% of 9
+Branches executed:100.00% of 8
+Taken at least once:37.50% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 8
+Taken at least once:50.00% of 8
+No calls
+
+=== flb_routes_mask.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_routes_mask.c'
+Lines executed:83.33% of 42
+Branches executed:76.92% of 26
+Taken at least once:42.31% of 26
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+=== flb_scheduler.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_scheduler.c'
+Lines executed:35.52% of 335
+Branches executed:43.64% of 110
+Taken at least once:25.45% of 110
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:84.62% of 13
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 22
+No branches
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_event.h'
+Lines executed:100.00% of 11
+No branches
+No calls
+
+=== flb_sds.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_sds.c'
+Lines executed:64.36% of 289
+Branches executed:71.54% of 123
+Taken at least once:49.59% of 123
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 10
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:90.00% of 10
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_utf8.h'
+Lines executed:100.00% of 9
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+=== flb_signv4.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_signv4.c'
+Lines executed:66.33% of 683
+Branches executed:75.56% of 401
+Taken at least once:51.37% of 401
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 5
+No branches
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 26
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+=== flb_slist.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_slist.c'
+Lines executed:87.50% of 184
+Branches executed:98.08% of 104
+Taken at least once:78.85% of 104
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 26
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:100.00% of 3
+No branches
+No calls
+
+=== flb_snappy.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_snappy.c'
+Lines executed:0.00% of 35
+Branches executed:0.00% of 12
+Taken at least once:0.00% of 12
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+=== flb_socket.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_socket.c'
+Lines executed:0.00% of 11
+Branches executed:0.00% of 6
+Taken at least once:0.00% of 6
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+=== flb_sosreport.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_sosreport.c'
+Lines executed:0.00% of 157
+Branches executed:0.00% of 49
+Taken at least once:0.00% of 49
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 4
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+=== flb_sqldb.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_sqldb.c'
+Lines executed:0.00% of 57
+Branches executed:0.00% of 20
+Taken at least once:0.00% of 20
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_str.h'
+Lines executed:0.00% of 10
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 18
+No branches
+No calls
+
+=== flb_storage.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_storage.c'
+Lines executed:31.86% of 295
+Branches executed:49.21% of 126
+Taken at least once:26.98% of 126
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:75.00% of 8
+Branches executed:100.00% of 8
+Taken at least once:37.50% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_str.h'
+Lines executed:90.00% of 10
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/sbuffer.h'
+Lines executed:0.00% of 28
+Branches executed:0.00% of 16
+Taken at least once:0.00% of 16
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack.h'
+Lines executed:0.00% of 4
+No branches
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:0.00% of 32
+Branches executed:0.00% of 18
+Taken at least once:0.00% of 18
+No calls
+
+File '/usr/include/x86_64-linux-gnu/bits/byteswap.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 4
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+=== flb_strptime.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_strptime.c'
+Lines executed:40.00% of 355
+Branches executed:51.95% of 308
+Taken at least once:27.27% of 308
+No calls
+
+=== flb_task.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_task.c'
+Lines executed:3.04% of 230
+Branches executed:3.64% of 110
+Taken at least once:2.73% of 110
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 26
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 13
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_router.h'
+Lines executed:0.00% of 9
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+=== flb_thread_pool.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_thread_pool.c'
+Lines executed:50.60% of 83
+Branches executed:38.46% of 26
+Taken at least once:26.92% of 26
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 26
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+No calls
+
+=== flb_time.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_time.c'
+Lines executed:51.06% of 188
+Branches executed:60.42% of 96
+Taken at least once:36.46% of 96
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:21.62% of 37
+Branches executed:33.33% of 18
+Taken at least once:5.56% of 18
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:62.50% of 8
+Branches executed:50.00% of 8
+Taken at least once:25.00% of 8
+No calls
+
+File '/usr/include/x86_64-linux-gnu/bits/byteswap.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+=== flb_typecast.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_typecast.c'
+Lines executed:41.81% of 299
+Branches executed:55.50% of 218
+Taken at least once:28.90% of 218
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/lib/msgpack-c/include/msgpack/pack_template.h'
+Lines executed:0.00% of 30
+Branches executed:0.00% of 30
+Taken at least once:0.00% of 30
+No calls
+
+File '/usr/include/x86_64-linux-gnu/bits/byteswap.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+=== flb_unescape.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_unescape.c'
+Lines executed:45.79% of 214
+Branches executed:60.28% of 141
+Taken at least once:39.01% of 141
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+=== flb_upstream.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_upstream.c'
+Lines executed:25.19% of 405
+Branches executed:23.00% of 200
+Taken at least once:14.00% of 200
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_stream.h'
+Lines executed:70.00% of 60
+Branches executed:85.71% of 14
+Taken at least once:64.29% of 14
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:81.48% of 27
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:84.62% of 13
+Branches executed:100.00% of 4
+Taken at least once:50.00% of 4
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_str.h'
+Lines executed:90.00% of 10
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_upstream.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+=== flb_upstream_ha.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_upstream_ha.c'
+Lines executed:0.00% of 168
+Branches executed:0.00% of 86
+Taken at least once:0.00% of 86
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 26
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_sds.h'
+Lines executed:0.00% of 2
+No branches
+No calls
+
+=== flb_upstream_node.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_upstream_node.c'
+Lines executed:0.00% of 95
+Branches executed:0.00% of 40
+Taken at least once:0.00% of 40
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+=== flb_uri.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_uri.c'
+Lines executed:0.00% of 85
+Branches executed:0.00% of 38
+Taken at least once:0.00% of 38
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:0.00% of 8
+Branches executed:0.00% of 8
+Taken at least once:0.00% of 8
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_uri.h'
+Lines executed:0.00% of 9
+Branches executed:0.00% of 22
+Taken at least once:0.00% of 22
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:0.00% of 13
+Branches executed:0.00% of 4
+Taken at least once:0.00% of 4
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:0.00% of 22
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_str.h'
+Lines executed:0.00% of 10
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+=== flb_utils.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_utils.c'
+Lines executed:49.93% of 669
+Branches executed:55.61% of 205
+Taken at least once:44.39% of 205
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_log.h'
+Lines executed:62.50% of 8
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:46.67% of 15
+Branches executed:50.00% of 4
+Taken at least once:25.00% of 4
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 22
+No branches
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_utf8.h'
+Lines executed:22.22% of 9
+Branches executed:0.00% of 2
+Taken at least once:0.00% of 2
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_str.h'
+Lines executed:90.00% of 10
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+=== flb_worker.c ===
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_memory.h'
+Lines executed:0.00% of 3
+No branches
+No calls
+
+File '/src/fluent-bit/src/flb_worker.c'
+Lines executed:85.71% of 63
+Branches executed:100.00% of 16
+Taken at least once:62.50% of 16
+No calls
+
+File '/src/fluent-bit/include/fluent-bit/flb_mem.h'
+Lines executed:87.50% of 8
+Branches executed:100.00% of 2
+Taken at least once:50.00% of 2
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_event.h'
+Lines executed:100.00% of 11
+No branches
+No calls
+
+File '/src/fluent-bit/lib/monkey/include/monkey/mk_core/mk_list.h'
+Lines executed:100.00% of 18
+No branches
+No calls
+
